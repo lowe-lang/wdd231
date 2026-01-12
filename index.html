@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WDD231 Course Home Page">
+    <meta name="author" content="John Lowen">
+    <title>Course Home Page</title>
+
+    <link href="styles/normalize.css" rel="stylesheet">
+    <link href="styles/small.css" rel="stylesheet">
+    <link href="styles/larger.css" rel="stylesheet">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/course.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="Site Logo" id="logo">
+        <span id="yourName">John Lowen</span>
+        <button id="hamburger" aria-label="Toggle Navigation">&#9776;</button>
+    </header>
+
+    <nav id="mainNav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="chamber.html">Chamber</a></li>
+            <li><a href="final.html">Final</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Home</h1>
+
+        <section id="section1">
+            <h2>About Me</h2>
+            <p>Hello! My name is John Lowen. I live in Ibadan, Nigeria, and I work as an Event Planner. I love watching
+                movies and listening to music. I am a student at Brigham Young University, currently studying Web and
+                Computer Programming.</p>
+        </section>
+
+        <section id="section2">
+            <h2>Skills & Learning</h2>
+            <p>I am currently developing skills in web design and programming, focusing on HTML, CSS, and JavaScript. I
+                enjoy building responsive websites and interactive features that provide a positive user experience.</p>
+            <ul>
+                <li>HTML5 & Semantic Structure</li>
+                <li>Responsive CSS Layouts (Flexbox, Grid)</li>
+                <li>JavaScript for DOM manipulation & interactivity</li>
+                <li>Data handling using arrays and objects</li>
+                <li>Debugging using browser DevTools</li>
+            </ul>
+        </section>
+
+        <section id="section3">
+            <h2>Projects & Experience</h2>
+            <p>Here are some projects I have worked on that demonstrate my skills and learning in web development and
+                programming:</p>
+            <ul>
+                <li><strong>Portfolio Website:</strong> Built with HTML, CSS, and JavaScript, showcasing course projects
+                    and interactive course cards.</li>
+                <li><strong>Grocery Store App:</strong> Python project implementing a shopping cart system with dynamic
+                    totals and item management.</li>
+                <li><strong>Life Expectancy Data Analysis:</strong> Analyzed CSV data using Python to calculate min,
+                    max, and average life expectancy by country.</li>
+                <li><strong>Whitewater Rafting Website:</strong> Designed a responsive website with maps, employee
+                    profiles, and a contact form.</li>
+            </ul>
+            <p>Each project highlights responsive design, interactivity, and the application of best coding practices.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses</h2>
+            <div id="courseCards">
+            </div>
+            <div id="courseFilters">
+                <button id="allCourses">All Courses</button>
+                <button id="wddCourses">WDD Courses</button>
+                <button id="cseCourses">CSE Courses</button>
+            </div>
+            <p>Total Credits: <span id="totalCredits">0</span></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            <a href="https://github.com/YourUsername" target="_blank" rel="noopener">GitHub</a> |
+            <a href="https://linkedin.com/in/YourProfile" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+        <p>&copy; <span id="currentyear"></span> John Lowen, Ibadan, Nigeria</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>

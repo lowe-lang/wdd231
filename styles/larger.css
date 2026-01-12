@@ -1,0 +1,30 @@
+@media (min-width: 48rem) {
+
+    nav {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    header {
+        padding: 1rem 2rem;
+    }
+
+    #courseCards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 64rem) {
+    #courseCards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
